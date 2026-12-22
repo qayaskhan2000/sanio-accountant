@@ -6,6 +6,7 @@ Write the cash you give to people, what comes back, and what you spend on grocer
 
 - Who owes you, and whom you owe
 - Daily spending: groceries, bills, house, travel
+- Staff salary: monthly pay, days off, advances and what is left to pay
 - WhatsApp and SMS reminders
 - Monthly reports
 - Text size, icon size and colours you choose
